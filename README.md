@@ -36,6 +36,9 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 **☁️ DevOps** @ <a href="https://omnisains.id" target="_blank">Yayasan Omnisains Indonesia</a>
 - Related to all full-stack systems I have developed | [Hidden Information]
 
+**⌨️ AI Orchestrator** @ <a href="https://indoplatform.id" target="_blank">Indoplatform</a>
+- CTO of a tiny business, building useful things.
+
 **:telescope: Finding** - Open to remote work and relocation opportunities @ Saudi Arabia.
 
 ## :video_camera: Exposed Projects
