@@ -20,7 +20,7 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 **🌐 Web Developer** @ <a href="https://solve8.co.id/" target="_blank">Solve8</a>
 - <a href="https://dashboard.digiport.telkomsel.com/" target="_blank">Telkomsel Product</a> | NextJS-TypeScript|Laravel
 
-**⚙️ GoLang Developer** @ <a href="https://hydsoft.id/" target="_blank">HydSoft</a>
+**⚙️ GoLang Programmer** @ <a href="https://hydsoft.id/" target="_blank">HydSoft</a>
 - <a href="https://hydsoft.id" target="_blank">Islamic Product</a> | Hyd Script (ETengo)-GoLang
 
 **🛠️ IT Generalist** @ <a href="https://syathiby.id" target="_blank">Ma'had al-Imam asy-Syathiby</a>
