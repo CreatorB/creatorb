@@ -6,6 +6,9 @@
 
 Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [creatorbe.github.io](https://creatorbe.github.io). I also enjoy typing string at a steady pace of around 80 WPM, long before AI made it easier, haha. But solving and creating impactful digital solutions is still what gives me a dopamine rush.
 
+<br>
+<p align="center">O̤̞̹T̩H̘̹͈͒E̮͙̟Rͫͭ̀S͗͑ C̞̫͙ͮ̊H̘͉̔̇̈A͕S͇̩̉E̬̠̗ P̦̟̞ͤ͑R̯͒O̬̫̖Gͯ̌Rͪ͗͛EͬS̋͒S͍͉ͪ̇ -͖ I͖͛̆ À̤̄ͦU̟ͨTO͖̖̬M̪̤Ă̱͖̘T͉̩ͣE̱̾ T̩͔̜̽͋H̞͙E͕͒̔ P̬̩͙R̳͑ͨ͌O̯̖̣ͤ͑̇CEͯͣͪŜ̰ͬS̗̺̱̀</p>
+
 ---
 
 ## :rocket: Current Mission
