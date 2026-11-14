@@ -13,13 +13,6 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 
 ## :rocket: Current Mission
 
-**:robot: AI Engineer** @ [Hidden Information]
-- <a href="https://github.com/CreatorB/drupal-ai" target="_blank">Fuzzy Search & Chat Bot</a> | Drupal & AI Models
-
-**👨‍💻📱 Fullstack Developer** @ <a href="https://wolftagon.com" target="_blank">Wolftagon</a>
-- <a href="https://med-map.org" target="_blank">Medical Manufacturers Platform</a> | NextJS-AdonisJS-Flutter
-- <a href="https://kolektibles.com" target="_blank">Kolektibles Card Collectors</a> | GoLang-Flutter
-
 **🌐 Web Developer** @ <a href="https://solve8.co.id/" target="_blank">Solve8</a>
 - <a href="https://dashboard.digiport.telkomsel.com/" target="_blank">Telkomsel Product</a> | NextJS-TypeScript|Laravel
 
@@ -36,11 +29,18 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 - <a href="https://github.com/CreatorB/kias_syathiby" target="_blank">KIAS - Islamic & Arabic Course</a> | TALL Stack
 - <a href="https://github.com/CreatorB/NextJS-mahadaly" target="_blank">Ma'had Aly - University Site</a> | NextJS-TypeScript
 
+**👨‍💻📱 Fullstack Developer** @ <a href="https://wolftagon.com" target="_blank">Wolftagon</a>
+- <a href="https://med-map.org" target="_blank">Medical Manufacturers Platform</a> | NextJS-AdonisJS-Flutter
+- <a href="https://kolektibles.com" target="_blank">Kolektibles Card Collectors</a> | GoLang-Flutter
+
 **☁️ DevOps** @ <a href="https://omnisains.id" target="_blank">Yayasan Omnisains Indonesia</a>
 - Related to all full-stack systems I have developed | [Hidden Information]
 
 **⌨️ AI Orchestrator** @ <a href="https://indoplatform.id" target="_blank">Indoplatform</a>
 - CTO of a tiny business, building useful things.
+
+**:robot: AI Engineer** @ [Hidden Information]
+- <a href="https://github.com/CreatorB/drupal-ai" target="_blank">Fuzzy Search & Chat Bot</a> | Drupal & AI Models
 
 **:telescope: Finding** - Open to remote work and relocation opportunities @ Saudi Arabia.
 
