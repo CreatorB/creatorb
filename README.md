@@ -38,6 +38,7 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 
 **⌨️ AI Orchestrator** @ <a href="https://indoplatform.id" target="_blank">Indoplatform</a>
 - CTO of a tiny business, building useful things.
+- How i built an agentic for ~cod~ing - <a href="https://github.com/CreatorB/h4ck">h4ck</a>
 
 **:robot: AI Engineer** @ [Hidden Information]
 - <a href="https://github.com/CreatorB/drupal-ai" target="_blank">Fuzzy Search & Chat Bot</a> | Drupal & AI Models
