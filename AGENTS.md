@@ -86,13 +86,18 @@ ADB, backend/CLI: jalankan). Gagal → perbaiki dan ulangi. Target: siap QA tanp
 pemilik.
 
 **Video UI:** perubahan yang mengubah tampilan wajib direkam satu video MP4 mobile (360 px)
-ke `work/reports/video/` supaya pemilik bisa langsung meninjau hasilnya; path video disebut di
-laporan handover. Setelah fitur terdeploy, video dihapus agar disk lokal bebas
+ke `work/reports/video/` (workspace ber beberapa app: `work/apps/<app>/reports/video/`) supaya
+pemilik bisa langsung meninjau hasilnya; tablet/desktop tidak perlu video karena mayoritas
+pengguna ada di HP; laporan handover **wajib** menyebut path video **dan URL bagikan**
+(`bash "<my-agents>/scripts/video-share.sh" publish --project <path> --slug <slug>`, atau
+`--file <path video>` bila video ada di luar pola folder) — path lokal tidak bisa dibuka dari
+HP. Setelah fitur terdeploy, video dihapus agar disk lokal bebas
 (`bash "<my-agents>/scripts/purge-video.sh" --slug <slug>`).
 
 **Laporan handover** (urutan tetap): **Status** `SIAP QA`/`ADA BLOCKER` · **Temuan** Blocker
 ("Tidak ada" bila bersih) dan Minor · **Verifikasi** perintah + hasil, error console/network/
-runtime, path video UI bila ada · **Checklist QA** prasyarat, langkah, hasil yang diharapkan.
+runtime, path video UI **dan URL bagikan** bila ada · **Checklist QA** prasyarat, langkah, hasil
+yang diharapkan.
 
 **Standar bersama:** tanpa atribusi model AI, tanpa karakter CJK, tanpa komentar di kode
 (`doctor.sh`). UI mobile-first responsive (uji 360 px dulu). Tawarkan jalur hemat token tanpa
