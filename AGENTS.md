@@ -90,8 +90,10 @@ pemilik.
 langsung meninjaunya; tablet/desktop tidak perlu video (mayoritas pengguna ada di HP); laporan
 handover **wajib** menyebut path video **dan URL bagikan**
 (`bash "<my-agents>/scripts/video-share.sh" publish --project <path> --slug <slug>`, atau
-`--file <path video>`). Setelah fitur terdeploy, video dihapus dari disk **dan** outbox, lalu
-URL mati dibuktikan 404: `bash "<my-agents>/scripts/purge-video.sh" --slug <slug> --outbox D:/video-outbox`.
+`--file <path video>`). **Video baru dihapus setelah deploy produksi**, bukan setelah deploy
+staging — selama fitur belum live di produksi, video dan URL-nya dibiarkan supaya pemilik bisa
+meninjaunya dari HP. Setelah fitur live di produksi, video dihapus dari disk **dan** outbox,
+lalu URL mati dibuktikan 404: `bash "<my-agents>/scripts/purge-video.sh" --slug <slug> --outbox D:/video-outbox`.
 
 **Versi rilis:** sebelum membangun berkas rilis, cek versi yang tayang di Play Store lalu catat di
 log versi (`bash "<my-agents>/scripts/versi-rilis.sh" catat --app <nama> --play <versi>`); versi
