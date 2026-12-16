@@ -4,19 +4,19 @@
   </a>
 </p>
 
-Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [creatorbe.github.io](https://creatorbe.github.io). I also enjoy typing string at a steady pace of around 80 WPM, long before AI made it easier, haha. But solving and creating impactful digital solutions is still what gives me a dopamine rush.
+Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [creatorbe.github.io](https://creatorbe.github.io). I also enjoy typing string at a steady pace of around 80 WPM, long before AI made it easier, haha... but crafting impactful solutions is still what gives me a dopamine rush.
 
 <br>
 <p align="center">O̤̞̹T̩H̘̹͈͒E̮͙̟Rͫͭ̀S͗͑ C̞̫͙ͮ̊H̘͉̔̇̈A͕S͇̩̉E̬̠̗ P̦̟̞ͤ͑R̯͒O̬̫̖Gͯ̌Rͪ͗͛EͬS̋͒S͍͉ͪ̇ -͖ I͖͛̆ À̤̄ͦU̟ͨTO͖̖̬M̪̤Ă̱͖̘T͉̩ͣE̱̾ T̩͔̜̽͋H̞͙E͕͒̔ P̬̩͙R̳͑ͨ͌O̯̖̣ͤ͑̇CEͯͣͪŜ̰ͬS̗̺̱̀</p>
 
 ---
 
-## :rocket: Current Mission
+## :rocket: My Latest (Not Last) Mission
 
 **🌐 Web Developer** @ <a href="https://solve8.co.id/" target="_blank">Solve8</a>
 - <a href="https://dashboard.digiport.telkomsel.com/" target="_blank">Telkomsel Product</a> | NextJS-TypeScript|Laravel
 
-**⚙️ GoLang Programmer** @ <a href="https://hydsoft.id/" target="_blank">HydSoft</a>
+**⌨️ Programmer** @ <a href="https://hydsoft.id/" target="_blank">HydSoft</a>
 - <a href="https://hydsoft.id" target="_blank">Islamic Product</a> | Hyd Script (ETengo)-GoLang
 
 **🛠️ IT Generalist** @ <a href="https://syathiby.id" target="_blank">Ma'had al-Imam asy-Syathiby</a>
@@ -36,7 +36,7 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 **☁️ DevOps** @ <a href="https://omnisains.id" target="_blank">Yayasan Omnisains Indonesia</a>
 - Related to all full-stack systems I have developed | [Hidden Information]
 
-**⌨️ AI Orchestrator** @ <a href="https://indoplatform.id" target="_blank">Indoplatform</a>
+**⚙️ AI Orchestrator** @ <a href="https://indoplatform.id" target="_blank">Indoplatform</a>
 - CTO of a tiny business, building useful things.
 - How i built an agentic for ~cod~ing - <a href="https://github.com/CreatorB/h4ck">h4ck</a>
 
@@ -50,12 +50,6 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 <div align="center">
   <a href="https://www.youtube.com/@HasanBasriCreatorbe" target="_blank" rel="noopener noreferrer" style="display: inline-block;"><img src="https://raw.githubusercontent.com/CreatorB/creatorb/main/hasan-creatorbe-cctv-obs-streaming.webp" alt="Device" width="500" /></a>
 </div>
-
----
-
-## 📊 Coding Stats
-
-[<img src="https://wakatime.com/share/@creatorbe/7fbf42be-14e2-4cb5-8ff8-9efdd35583cd.svg" width="100%">](https://wakatime.com/@creatorbe)
 
 ---
 
