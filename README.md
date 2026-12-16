@@ -13,8 +13,9 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 
 ## :rocket: My Latest (Not Last) Mission
 
-**🌐 Web Developer** @ <a href="https://solve8.co.id/" target="_blank">Solve8</a>
+**👨‍💻 Fullstack Developer** @ <a href="https://solve8.co.id/" target="_blank">Solve8</a>
 - <a href="https://dashboard.digiport.telkomsel.com/" target="_blank">Telkomsel Product</a> | NextJS-TypeScript|Laravel
+- <a href="https://nadisafar.tigo.co.id/" target="_blank">Umrah & Hajj smartwatch tracker</a> | Go-NextJS|Flutter
 
 **⌨️ Programmer** @ <a href="https://hydsoft.id/" target="_blank">HydSoft</a>
 - <a href="https://hydsoft.id" target="_blank">Islamic Product</a> | Hyd Script (ETengo)-GoLang
@@ -29,7 +30,7 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 - <a href="https://github.com/CreatorB/kias_syathiby" target="_blank">KIAS - Islamic & Arabic Course</a> | TALL Stack
 - <a href="https://github.com/CreatorB/NextJS-mahadaly" target="_blank">Ma'had Aly - University Site</a> | NextJS-TypeScript
 
-**👨‍💻📱 Fullstack Developer** @ <a href="https://wolftagon.com" target="_blank">Wolftagon</a>
+**📱 Mobile Developer** @ <a href="https://wolftagon.com" target="_blank">Wolftagon</a>
 - <a href="https://med-map.org" target="_blank">Medical Manufacturers Platform</a> | NextJS-AdonisJS-Flutter
 - <a href="https://kolektibles.com" target="_blank">Kolektibles Card Collectors</a> | GoLang-Flutter
 
@@ -43,7 +44,7 @@ Hi 👋 I'm Hasan a.k.a `creatorbe` 🔬 -- Software Engineer and Author at [cre
 **:robot: AI Engineer** @ [Hidden Information]
 - <a href="https://github.com/CreatorB/drupal-ai" target="_blank">Fuzzy Search & Chat Bot</a> | Drupal & AI Models
 
-**:telescope: Finding** - Open to remote work and relocation opportunities @ Saudi Arabia.
+**:telescope: Finding** - Open to remote work and relocation opportunities 🌐 Saudi Arabia.
 
 ## :video_camera: Exposed Projects
 
